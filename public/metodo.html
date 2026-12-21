@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Método Pracinha — Dr. John A.</title>
+<meta name="description" content="Uma nova forma de manipular informações: comparar o que disseram com o que o documento mostra. Ebook do Dr. John A., com a tese como amostra da aplicação do método.">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;overflow:hidden}
+body{background:#020604;color:#e8fff2;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.rain{position:fixed;inset:0;opacity:.13;font-family:monospace;color:#2bff9e;font-size:15px;line-height:1.6;white-space:pre;pointer-events:none;overflow:hidden}
+main{position:relative;height:100dvh;max-width:1180px;margin:0 auto;padding:clamp(14px,3vh,34px) clamp(16px,4vw,44px);display:grid;grid-template-columns:1.25fr .85fr;gap:clamp(16px,3vw,44px);align-items:center}
+.eyebrow{color:#2bff9e;font-family:monospace;letter-spacing:.18em;font-size:clamp(11px,1.4vh,13px);text-transform:uppercase}
+h1{font-size:clamp(34px,7vh,68px);line-height:1.02;margin:.18em 0 .25em}
+h1 span{color:#1e7bff;text-shadow:0 0 24px rgba(30,123,255,.65)}
+.lead{font-size:clamp(16px,2.5vh,21px);line-height:1.45;color:#c9f5da;max-width:34em}
+.points{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:clamp(12px,2.4vh,24px)}
+.point{border:1px solid rgba(43,255,158,.28);border-radius:14px;padding:clamp(9px,1.6vh,15px);background:rgba(4,24,14,.72)}
+.point b{color:#7be7ff;display:block;font-size:clamp(13px,1.9vh,15px);margin-bottom:4px}
+.point p{font-size:clamp(12px,1.8vh,14px);line-height:1.4;color:#c9f5da}
+.formula{font-family:monospace;color:#2bff9e;margin-top:clamp(10px,2vh,18px);font-size:clamp(13px,2vh,16px)}
+.card{display:block;text-decoration:none;color:inherit;border:1px solid rgba(123,231,255,.5);border-radius:22px;padding:clamp(16px,3vh,28px);background:linear-gradient(160deg,rgba(10,42,143,.42),rgba(2,10,6,.94) 62%);transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;will-change:transform}
+.card:hover,.card:focus-visible{border-color:#7be7ff;box-shadow:0 18px 60px rgba(30,123,255,.35);outline:none}
+.card svg{width:min(205px,31vh);height:auto;display:block;margin:0 auto;border-radius:16px}
+.card h2{text-align:center;font-size:clamp(22px,3.6vh,32px);margin-top:.5em}
+.card .sub{text-align:center;color:#c9f5da;font-size:clamp(13px,2vh,15px);margin-top:.35em;line-height:1.4}
+.price{text-align:center;margin-top:.7em}
+.price b{font-size:clamp(30px,5vh,44px);color:#2bff9e}
+.price span{display:block;color:#9fd8b8;font-size:13px}
+.cta{margin-top:1em;text-align:center;background:#1e7bff;color:#fff;font-weight:700;font-size:clamp(16px,2.4vh,19px);padding:.85em 1em;border-radius:14px;box-shadow:0 8px 30px rgba(30,123,255,.5)}
+.card:hover .cta{background:#2bff9e;color:#02120a}
+.note{text-align:center;color:#9fd8b8;font-size:12px;margin-top:.7em}
+@media (max-width:760px){
+ main{grid-template-columns:1fr;gap:10px;padding:14px 16px;align-content:center}
+ h1{font-size:clamp(30px,6vh,42px)}
+ .lead{font-size:15px}
+ .points{grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
+ .point{padding:9px}.point p{font-size:12px}
+ .formula{display:none}
+ .card{padding:14px}
+ .card svg{width:min(118px,17vh)}
+ .card h2{font-size:22px;margin-top:.3em}
+ .price b{font-size:30px}
+ .cta{margin-top:.6em;padding:.7em}
+}
+@media (max-height:640px){.points{display:none}.card svg{width:min(110px,20vh)}}
+</style>
+</head>
+<body>
+<div class="rain" aria-hidden="true">1010010110  0101101001  1100101011  0010110100  1011010010  0100101101
+0101101001  1010010110  0010110100  1100101011  0100101101  1011010010
+1100101011  0010110100  1011010010  0101101001  1010010110  0010110100
+0010110100  1100101011  0100101101  1010010110  0101101001  1011010010
+1011010010  0100101101  1010010110  0010110100  1100101011  0101101001</div>
+<main>
+ <section>
+  <p class="eyebrow">Ebook · Dr. John A.</p>
+  <h1>Método <span>Pracinha</span></h1>
+  <p class="lead">Uma nova forma de manipular informações: comparar o que disseram com o que o documento mostra — tese contra tese, prova contra prova, sem achismo no meio.</p>
+  <div class="points">
+   <div class="point"><b>O que é</b><p>Um método genérico de confronto de teses, em 11 seções, com replicação em 8 passos e checklist.</p></div>
+   <div class="point"><b>Pra que serve</b><p>Montar, testar e derrubar uma tese com documento primário — em qualquer tema, não só num caso.</p></div>
+   <div class="point"><b>Quem criou</b><p>Dr. John A., pesquisador independente. O método nasceu da pesquisa dele e virou fórmula reutilizável.</p></div>
+   <div class="point"><b>A ideia</b><p>Dentro vai a tese inteira como amostra da aplicação: tu aprende a fórmula e vê ela funcionando.</p></div>
+  </div>
+  <p class="formula">A + B¹/B₂ = D &nbsp;·&nbsp; fato · documento · explicação lícita</p>
+ </section>
+ <a class="card" id="card" href="https://pay.hotmart.com/G109100346H" aria-label="Adquirir Método Pracinha por R$ 49,99">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Pracinha">
+  <title>Pracinha — olhos lâmina azuis e sorriso crescente sobre código verde</title>
+  <defs>
+    <linearGradient id="azul" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0a2a8f"/><stop offset=".55" stop-color="#1e7bff"/><stop offset="1" stop-color="#7be7ff"/>
+    </linearGradient>
+    <filter id="brilho" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="9" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="512" height="512" fill="#020604"/>
+  <g font-family="monospace" font-size="24" fill="#2bff9e" opacity=".45">
+    <text x="34" y="70">1</text><text x="34" y="112">0</text><text x="34" y="154">1</text><text x="34" y="196">0</text>
+    <text x="452" y="92">1</text><text x="452" y="134">0</text><text x="452" y="176">1</text><text x="452" y="218">0</text>
+    <text x="96" y="452">0</text><text x="392" y="462">1</text><text x="240" y="58">0</text>
+  </g>
+  <g fill="#ffcc66">
+    <circle cx="256" cy="96" r="6"/><circle cx="256" cy="140" r="6"/>
+    <circle cx="226" cy="120" r="5"/><circle cx="286" cy="120" r="5"/><circle cx="270" cy="128" r="4"/>
+  </g>
+  <!-- olhos lâmina azuis inclinados pra dentro -->
+  <g fill="url(#azul)" stroke="#8ce6ff" stroke-width="3" filter="url(#brilho)">
+    <path d="M232 252 L150 214 L44 178 L96 244 L176 262 Z"/>
+    <path d="M280 252 L362 214 L468 178 L416 244 L336 262 Z"/>
+  </g>
+  <g fill="#d2f5ff" opacity=".9">
+    <path d="M196 240 L120 216 L176 248 Z"/>
+    <path d="M316 240 L392 216 L336 248 Z"/>
+  </g>
+  <!-- sorriso largo em crescente -->
+  <path d="M92 318 Q256 452 420 318 Q256 392 92 318 Z" fill="url(#azul)" filter="url(#brilho)"/>
+  <path d="M386 330 q22 -30 0 -58 q-20 -26 2 -52" fill="none" stroke="#dcffeb" stroke-width="7" stroke-linecap="round" opacity=".35"/>
+</svg>
+
+  <h2>Adquirir Método Pracinha</h2>
+  <p class="sub">Ebook completo, leitura direta.<br>Pagamento único, sem mensalidade.</p>
+  <p class="price"><b>R$ 49,99</b><span>garantia de 7 dias</span></p>
+  <p class="cta">Quero o método →</p>
+  <p class="note">Toque no card pra ir ao pagamento seguro</p>
+ </a>
+</main>
+<script>
+const card=document.getElementById('card');
+card.addEventListener('pointermove',e=>{
+ const r=card.getBoundingClientRect();
+ const x=(e.clientX-r.left)/r.width-.5, y=(e.clientY-r.top)/r.height-.5;
+ card.style.transform='perspective(900px) rotateY('+(x*10)+'deg) rotateX('+(-y*10)+'deg) translateY(-4px)';
+});
+card.addEventListener('pointerleave',()=>card.style.transform='');
+</script>
+</body>
+</html>

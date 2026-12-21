@@ -1,6 +1,10 @@
 {
   "routes": [
     {
+      "src": "/metodo",
+      "dest": "/metodo.html"
+    },
+    {
       "src": "/manifest.json",
       "headers": {
         "Access-Control-Allow-Origin": "*"
