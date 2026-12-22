@@ -116,7 +116,7 @@ dialog .fechar{margin-top:18px;width:100%;border:0;background:#1e7bff;color:#fff
     <p>Ele entra aqui, aberto no meio da página, assim que for publicado no YouTube.</p>
    </div>
   </section>
-  <aside class="buy" id="buy">
+  <aside class="buy" id="buy" aria-label="Entrar na fila do Código Pracinha">
    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Pracinha">
   <title>Pracinha — olhos lâmina azuis e sorriso crescente sobre código verde</title>
   <defs>
@@ -150,12 +150,12 @@ dialog .fechar{margin-top:18px;width:100%;border:0;background:#1e7bff;color:#fff
   <path d="M92 318 Q256 452 420 318 Q256 392 92 318 Z" fill="url(#azul)" filter="url(#brilho)"/>
   <path d="M386 330 q22 -30 0 -58 q-20 -26 2 -52" fill="none" stroke="#dcffeb" stroke-width="7" stroke-linecap="round" opacity=".35"/>
 </svg>
-   <h2>Adotar um Pracinha</h2>
+   <h2>Entrar na fila</h2>
    <p class="sub">Código completo, pagamento único, sem mensalidade do Pracinha. As chaves são tuas — ninguém tem acesso a elas.</p>
    <p class="data">liberação · 4 de maio</p>
    <!-- Link Mercado Pago: preencher MP_LINK quando o dono decidir o preço e o checkout estiver confirmado. Sem link, o botão fica desabilitado de propósito. -->
-   <button class="cta" id="cta" disabled>Adquirir agora</button>
-   <p class="note" id="cta-note">Pagamento pelo Mercado Pago em configuração.<br>Quer entrar na fila já? Comenta <b>ADOTA</b> num vídeo ou chama na DM <b>@el_john_john04</b>.</p>
+   <button class="cta" id="cta" disabled aria-label="Entrar na fila do Código Pracinha, liberação em 4 de maio">Entrar na fila</button>
+   <p class="note" id="cta-note">Pagamento pelo Mercado Pago pra garantir lugar na fila — em configuração.<br>Quer entrar na fila já? Comenta <b>ADOTA</b> num vídeo ou chama na DM <b>@el_john_john04</b>.</p>
   </aside>
  </main>
 </div>
@@ -180,7 +180,7 @@ if (MP_LINK) {
   const cta = document.getElementById('cta');
   cta.disabled = false;
   cta.addEventListener('click', () => location.href = MP_LINK);
-  document.getElementById('cta-note').textContent = 'Pagamento seguro pelo Mercado Pago. Liberação em 4 de maio, na ordem da fila.';
+  document.getElementById('cta-note').textContent = 'Pagamento pelo Mercado Pago pra garantir teu lugar na fila. Liberação em 4 de maio, na ordem da fila.';
 }
 
 const DETALHES = {
