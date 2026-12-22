@@ -5,6 +5,10 @@
       "dest": "/metodo.html"
     },
     {
+      "src": "/codigo",
+      "dest": "/codigo.html"
+    },
+    {
       "src": "/manifest.json",
       "headers": {
         "Access-Control-Allow-Origin": "*"
