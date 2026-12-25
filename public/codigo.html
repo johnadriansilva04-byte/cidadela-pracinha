@@ -151,11 +151,11 @@ dialog .fechar{margin-top:18px;width:100%;border:0;background:#1e7bff;color:#fff
   <path d="M386 330 q22 -30 0 -58 q-20 -26 2 -52" fill="none" stroke="#dcffeb" stroke-width="7" stroke-linecap="round" opacity=".35"/>
 </svg>
    <h2>Entrar na fila</h2>
-   <p class="sub">Código completo, pagamento único, sem mensalidade do Pracinha. As chaves são tuas — ninguém tem acesso a elas.</p>
+   <p class="sub">Código completo, pagamento único de <b>R$ 97,99</b>, sem mensalidade do Pracinha. As chaves são tuas — ninguém tem acesso a elas.</p>
    <p class="data">liberação · 4 de maio</p>
    <!-- Link Mercado Pago: preencher MP_LINK quando o dono decidir o preço e o checkout estiver confirmado. Sem link, o botão fica desabilitado de propósito. -->
    <button class="cta" id="cta" disabled aria-label="Entrar na fila do Código Pracinha, liberação em 4 de maio">Entrar na fila</button>
-   <p class="note" id="cta-note">Pagamento pelo Mercado Pago pra garantir lugar na fila — em configuração.<br>Quer entrar na fila já? Comenta <b>ADOTA</b> num vídeo ou chama na DM <b>@el_john_john04</b>.</p>
+   <p class="note" id="cta-note">Pagamento pelo Mercado Pago pra garantir lugar na fila.<br>Quer entrar na fila já? Comenta <b>ADOTA</b> num vídeo ou chama na DM <b>@el_john_john04</b>.</p>
   </aside>
  </main>
 </div>
@@ -169,7 +169,7 @@ dialog .fechar{margin-top:18px;width:100%;border:0;background:#1e7bff;color:#fff
 // ID do vídeo longo no YouTube (ex.: "dQw4w9WgXcQ"). Vazio = capa com aviso.
 const YOUTUBE_ID = "";
 // Link real de checkout Mercado Pago da fila/código. Vazio = botão desabilitado.
-const MP_LINK = "";
+const MP_LINK = "https://app.pracinha.online/fila/checkout";
 
 if (YOUTUBE_ID) {
   document.getElementById('video').innerHTML =
