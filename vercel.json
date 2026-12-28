@@ -1,34 +1,4 @@
 {
-  "routes": [
-    {
-      "src": "/bio",
-      "dest": "/links.html"
-    },
-    {
-      "src": "/links",
-      "dest": "/links.html"
-    },
-    {
-      "src": "/metodo",
-      "dest": "/metodo.html"
-    },
-    {
-      "src": "/codigo",
-      "dest": "/codigo.html"
-    },
-    {
-      "src": "/manifest.json",
-      "headers": {
-        "Access-Control-Allow-Origin": "*"
-      }
-    },
-    {
-      "src": "/sw.js",
-      "headers": {
-        "Service-Worker-Allowed": "/"
-      }
-    }
-  ],
   "cleanUrls": true,
   "rewrites": [
     {
@@ -46,6 +16,26 @@
     {
       "source": "/codigo",
       "destination": "/codigo.html"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/manifest.json",
+      "headers": [
+        {
+          "key": "Access-Control-Allow-Origin",
+          "value": "*"
+        }
+      ]
+    },
+    {
+      "source": "/sw.js",
+      "headers": [
+        {
+          "key": "Service-Worker-Allowed",
+          "value": "/"
+        }
+      ]
     }
   ]
 }
